@@ -3,7 +3,7 @@
 [![CI](https://github.com/jayblast-spec/gatewayproof/actions/workflows/ci.yml/badge.svg)](https://github.com/jayblast-spec/gatewayproof/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/gatewayproof)](https://www.npmjs.com/package/gatewayproof)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Docs](https://img.shields.io/badge/docs-gatewayproof.vercel.app-5eeab0)](https://gatewayproof.vercel.app)
+[![Docs](https://img.shields.io/badge/docs-github%20pages-5eeab0)](https://jayblast-spec.github.io/gatewayproof/)
 
 ![gatewayproof: conformance-testing an OpenAI-compatible LLM gateway](./docs/banner.svg)
 
@@ -122,6 +122,12 @@ npm run build
 npx tsx examples/demo.ts   # runs the suite against a correct fixture and a deliberately buggy one
 ```
 
+## Need it run for you?
+
+- **LLM Gateway Conformance Check (48h, $99)** — I run this suite against your gateway and send a written report: https://veroputech.gumroad.com/l/llm-gateway-conformance-check-48h
+- **CI Gate Setup (48h, $149)** — a PR that adds gatewayproof to your GitHub Actions with a passing run: https://veroputech.gumroad.com/l/ci-gate-setup-48h
+- **Own it** — this repo, the npm name and the copyright are for sale as part of the [CI / Infra Tool Pack](https://veroputech.gumroad.com/l/ci-infra-tool-pack). Using it under MIT stays free either way.
+
 ## License
 
 MIT
@@ -140,4 +146,4 @@ This is one of 8 independent open-source infrastructure tools, each built agains
 
 ---
 
-Built by [ArkNet Digital](https://github.com/jayblast-spec).
+Built and maintained by [Michael](https://github.com/jayblast-spec) · [ArkNet Digital](https://arknet.digital).
